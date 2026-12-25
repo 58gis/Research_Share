@@ -35,13 +35,21 @@ a { color: var(--accent); text-underline-offset: .22em; overflow-wrap: anywhere;
 .q2-pane iframe { width: 100%; height: min(70vh, 44rem); border: 1px solid var(--line); margin-top: .8rem; background: #fff; }
 .q2-pane details { margin-block: .9rem; }
 .q2-pane summary { font-weight: 600; }
+/* 12月25日の比較表 */
+.topics-1225-scroll { max-width: 100%; overflow-x: auto; margin: .9rem 0; }
+.topics-1225-scroll table { width: 100%; min-width: 34rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.topics-1225-scroll th, .topics-1225-scroll td { border-bottom: 1px solid var(--line); padding: .55rem .65rem; text-align: right; }
+.topics-1225-scroll th:first-child { text-align: left; }
+.topics-1225-scroll thead th { background: #f4f6f8; }
+.topics-1225-scroll small { display: block; font-weight: 400; }
+.topics-1225-scroll:focus-visible { outline-offset: -2px; }
 </style>
 </head>
 <body>
 <main class="q2-share" id="q2-60" aria-labelledby="q2-title">
   <h1 id="q2-title">住みここち総合満足度の回帰分析</h1>
 
-  <nav class="q2-nav" aria-label="共有結果"><a href="#q2-table">回帰表</a><a href="#q2-map">残差と差分の地図</a><a href="#q2-topics">有意な広告トピック</a><a href="./06_progress-20261220.html">12月20日　マンション広告に表れる地域像と住民評価</a></nav>
+  <nav class="q2-nav" aria-label="共有結果"><a href="#q2-table">回帰表</a><a href="#q2-map">残差と差分の地図</a><a href="#q2-topics">有意な広告トピック</a><a href="./06_progress-20261220.html">12月20日　マンション広告に表れる地域像と住民評価</a><a href="#topics-1225">12/25　マンション広告と住みここちの比較</a></nav>
   <section class="q2-pane" id="q2-table">
     <h2>回帰表</h2>
     <details><summary>Topic 12ありの回帰表</summary><p><a href="./q2_60/0085_20_08231_K18_N10000_B9000_R920m_M30_%E7%B7%8F%E5%90%88%E8%A9%95%E4%BE%A1%E9%87%8D%E5%9B%9E%E5%B8%B0%E8%A1%A8.html">回帰表を単独で開く</a></p><iframe src="./q2_60/0085_20_08231_K18_N10000_B9000_R920m_M30_%E7%B7%8F%E5%90%88%E8%A9%95%E4%BE%A1%E9%87%8D%E5%9B%9E%E5%B8%B0%E8%A1%A8.html" title="Topic 12ありの回帰表" loading="lazy"></iframe></details><details><summary>Topic 12除外の回帰表</summary><p><a href="./q2_60/0085_30_08231_K18_N10000_B9000_R920m_M30_%E7%B7%8F%E5%90%88%E8%A9%95%E4%BE%A1%E9%87%8D%E5%9B%9E%E5%B8%B0%E8%A1%A8_Topic12%E9%99%A4%E5%A4%96.html">回帰表を単独で開く</a></p><iframe src="./q2_60/0085_30_08231_K18_N10000_B9000_R920m_M30_%E7%B7%8F%E5%90%88%E8%A9%95%E4%BE%A1%E9%87%8D%E5%9B%9E%E5%B8%B0%E8%A1%A8_Topic12%E9%99%A4%E5%A4%96.html" title="Topic 12除外の回帰表" loading="lazy"></iframe></details>
@@ -111,6 +119,24 @@ a { color: var(--accent); text-underline-offset: .22em; overflow-wrap: anywhere;
 <details><summary>5％水準を下回ったモデルと係数</summary><ul><li>Topic 12あり／統制＋広告／全投入　係数 +0.335、p=0.0191</li><li>Topic 12あり／統制＋広告／ステップワイズ　係数 +0.345、p=0.012</li><li>Topic 12除外／統制＋広告／全投入　係数 +0.322、p=0.0215</li><li>Topic 12除外／統制＋広告／ステップワイズ　係数 +0.313、p=0.021</li></ul></details>
 </article></div>
   </section>
+<section class="q2-pane" id="topics-1225" aria-labelledby="topics-1225-title">
+<h2 id="topics-1225-title">12/25　マンション広告と住みここちの比較</h2>
+<p>広告物件数と回答数がそれぞれ30件以上の397駅について、広告の指標を変えると住民評価との順位相関がどう変わるかを見ました。</p>
+<p>広告の指標には、駅別トピックNPMIと、関連する語が説明文に出てくる物件の割合（言及率）を使いました。住民評価は各設問の駅別平均です。</p>
+<div class="topics-1225-scroll" role="region" aria-label="4項目の比較表" tabindex="0"><table>
+<thead>
+<tr><th scope="col">設問とトピック</th><th scope="col">NPMI<br>との相関</th><th scope="col">言及率<br>との相関</th><th scope="col">ずれた駅<br>（NPMI）</th><th scope="col">うち両方で<br>同方向</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">閑静さ<small>Topic 3　閑静な住宅街</small></th><td>0.341</td><td>0.352</td><td>29駅</td><td>14駅</td></tr>
+<tr><th scope="row">スーパー・量販店等<small>Topic 9　日常生活施設</small></th><td>0.007</td><td>0.033</td><td>43駅</td><td>21駅</td></tr>
+<tr><th scope="row">公園・緑地等<small>Topic 6　散歩・運動</small></th><td>0.332</td><td>0.328</td><td>20駅</td><td>4駅</td></tr>
+<tr><th scope="row">保育施設等<small>Topic 13　学校・学区と子育て</small></th><td>0.027</td><td>0.013</td><td>49駅</td><td>19駅</td></tr>
+</tbody>
+</table></div>
+<p><small>順位相関はスピアマンの順位相関係数です。広告指標と住民評価の一方が上位25％、もう一方が下位25％に入る駅を「ずれた駅」としました。</small></p>
+<p>公園・緑地では、順位相関はほぼ同じでしたが、NPMIでずれた20駅のうち、言及率でも同じ方向にずれたのは4駅でした。</p>
+</section>
 </main>
 </body>
 </html>
