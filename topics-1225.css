@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  color: #182634;
+  background: #fff;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+main {
+  box-sizing: border-box;
+  width: min(100%, 56rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  line-height: 1.35;
+}
+p { margin: 0 0 .8rem; }
+.topics-1225-scroll {
+  max-width: 100%;
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+.topics-1225-scroll:focus-visible {
+  outline: 2px solid #145a82;
+  outline-offset: -2px;
+}
+table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+th, td {
+  border: 1px solid #cbd5df;
+  padding: .55rem .65rem;
+  text-align: right;
+}
+th:first-child { text-align: left; }
+thead th { background: #f4f6f8; }
+th small { display: block; font-weight: 400; }
