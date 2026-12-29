@@ -2,30 +2,98 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>12/25　マンション広告と住みここちの比較</title>
 <link rel="stylesheet" href="./topics-1225.css">
 </head>
 <body>
-<main>
-<section id="topics-1225" aria-labelledby="topics-1225-title">
-<h1 id="topics-1225-title">12/25　マンション広告と住みここちの比較</h1>
-<p>広告物件数と回答数がそれぞれ30件以上の397駅について、広告の指標を変えると住民評価との順位相関がどう変わるかを見ました。</p>
-<p>広告の指標には、駅別トピックNPMIと、関連する語が説明文に出てくる物件の割合（言及率）を使いました。住民評価は各設問の駅別平均です。</p>
-<div class="topics-1225-scroll" role="region" aria-label="4項目の比較表" tabindex="0"><table>
-<thead>
-<tr><th scope="col">設問とトピック</th><th scope="col">NPMI<br>との相関</th><th scope="col">言及率<br>との相関</th><th scope="col">ずれた駅<br>（NPMI）</th><th scope="col">うち両方で<br>同方向</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">閑静さ<small>Topic 3　閑静な住宅街</small></th><td>0.341</td><td>0.352</td><td>29駅</td><td>14駅</td></tr>
-<tr><th scope="row">スーパー・量販店等<small>Topic 9　日常生活施設</small></th><td>0.007</td><td>0.033</td><td>43駅</td><td>21駅</td></tr>
-<tr><th scope="row">公園・緑地等<small>Topic 6　散歩・運動</small></th><td>0.332</td><td>0.328</td><td>20駅</td><td>4駅</td></tr>
-<tr><th scope="row">保育施設等<small>Topic 13　学校・学区と子育て</small></th><td>0.027</td><td>0.013</td><td>49駅</td><td>19駅</td></tr>
-</tbody>
-</table></div>
-<p><small>順位相関はスピアマンの順位相関係数です。広告指標と住民評価の一方が上位25％、もう一方が下位25％に入る駅を「ずれた駅」としました。</small></p>
-<p>公園・緑地では、順位相関はほぼ同じでしたが、NPMIでずれた20駅のうち、言及率でも同じ方向にずれたのは4駅でした。</p>
+<main id="topics-1225">
+<header>
+<h1>12/25　マンション広告と住みここちの比較</h1>
+<p class="intro"><strong>397駅における広告指標と住民評価の順位相関の比較</strong></p>
+<p>対象は広告物件数・有効回答数が各30件以上の駅。住民評価には「住みここち」の設問別・駅別平均を使用。広告指標は駅別トピックNPMIと言及率の2種類。</p>
+<div class="equation" role="math" aria-label="駅ごとの言及率は、対象項目の関連語を説明文に一つ以上含む物件数を、その駅に割り当てた全広告物件数で割り、100を掛けた値">
+<table role="presentation"><tbody><tr>
+<td class="fend">言及率（%）＝</td>
+<td class="middle"><div class="numerator">その駅の広告物件のうち、説明文に関連語を1語以上含む物件数</div><div>その駅に割り当てた広告物件数</div></td>
+<td class="fend">× 100</td>
+</tr></tbody></table>
+</div>
+<p class="note">例　公園・緑地の関連語は「公園」「緑地」「緑道」。同じ説明文に複数の関連語がある場合も、1物件として集計。</p>
+<details><summary>4項目の関連語と集計条件</summary>
+<dl><dt>閑静さ</dt><dd>閑静、静かな、静かで、静寂、落ち着いた住宅</dd>
+<dt>スーパー・量販店等</dt><dd>スーパー、量販店（「スーパーカー」を除外）</dd>
+<dt>公園・緑地等</dt><dd>公園、緑地、緑道</dd>
+<dt>保育施設等</dt><dd>保育園、保育所、認定こども園、児童館、保育施設</dd></dl>
+<p>広告物件は920m以内の最近傍駅に割当て。住民評価は駅まで徒歩15分以内の集合住宅居住者による回答を使用。対象397駅で広告25,501物件、回答48,540件。</p>
+</details>
+<p class="note">以下の表・グラフは既存集計の再掲。既存の言及率の検索対象はリード文と説明文。上の式は説明文に絞る場合の定義。</p>
+</header>
+<section>
+<h2>図1　広告指標の違いによる住民評価との順位相関の変化</h2>
+<figure aria-label="4項目の順位相関の比較">
+<div class="key"><span><i class="square first"></i>駅別トピックNPMI</span><span><i class="square second"></i>言及率</span></div>
+<div class="axis" aria-hidden="true"><div></div><div class="ticks"><span style="left:0%">0.0</span><span style="left:25%">0.1</span><span style="left:50%">0.2</span><span style="left:75%">0.3</span><span style="left:100%">0.4</span></div></div>
+<div class="compare"><div><strong>閑静さ</strong><small>Topic 3　閑静な住宅街</small></div><div><div class="track" aria-label="NPMIとの順位相関 0.341"><div class="scale"><i class="first" style="width:85.25%"></i></div><div class="value">0.341</div></div><div class="track" aria-label="言及率との順位相関 0.352"><div class="scale"><i class="second" style="width:88.00%"></i></div><div class="value">0.352</div></div></div></div>
+<div class="compare"><div><strong>スーパー・量販店等</strong><small>Topic 9　日常生活施設</small></div><div><div class="track" aria-label="NPMIとの順位相関 0.007"><div class="scale"><i class="first" style="width:1.75%"></i></div><div class="value">0.007</div></div><div class="track" aria-label="言及率との順位相関 0.033"><div class="scale"><i class="second" style="width:8.25%"></i></div><div class="value">0.033</div></div></div></div>
+<div class="compare"><div><strong>公園・緑地等</strong><small>Topic 6　散歩・運動</small></div><div><div class="track" aria-label="NPMIとの順位相関 0.332"><div class="scale"><i class="first" style="width:83.00%"></i></div><div class="value">0.332</div></div><div class="track" aria-label="言及率との順位相関 0.328"><div class="scale"><i class="second" style="width:82.00%"></i></div><div class="value">0.328</div></div></div></div>
+<div class="compare"><div><strong>保育施設等</strong><small>Topic 13　学校・学区と子育て</small></div><div><div class="track" aria-label="NPMIとの順位相関 0.027"><div class="scale"><i class="first" style="width:6.75%"></i></div><div class="value">0.027</div></div><div class="track" aria-label="言及率との順位相関 0.013"><div class="scale"><i class="second" style="width:3.25%"></i></div><div class="value">0.013</div></div></div></div>
+
+<figcaption>スピアマンの順位相関係数 ρ（397駅、都市条件の調整前）。各項目の上段はNPMI、下段は言及率。</figcaption>
+</figure>
 </section>
+<section>
+<h2>表1　広告指標と住民評価の順位が大きく異なる駅</h2>
+<p>広告指標と住民評価の一方が上位25％、他方が下位25％に入る駅を候補駅として抽出。</p>
+<div class="scroll overflow" role="region" aria-label="項目別の順位相関と候補駅数" tabindex="0">
+<table>
+<thead><tr><th scope="col">項目</th><th scope="col">順位相関<br>（NPMI）</th><th scope="col">順位相関<br>（言及率）</th><th scope="col">候補駅数<br>（NPMI）</th><th scope="col">候補駅数<br>（言及率）</th><th scope="col">両指標で<br>同方向</th></tr></thead>
+<tbody><tr class="quiet"><th scope="row">閑静さ</th><td>0.341</td><td>0.352</td><td>29駅</td><td>24駅</td><td>14駅</td></tr>
+<tr class="shopping"><th scope="row">スーパー・量販店等</th><td>0.007</td><td>0.033</td><td>43駅</td><td>46駅</td><td>21駅</td></tr>
+<tr class="parks"><th scope="row">公園・緑地等</th><td>0.332</td><td>0.328</td><td>20駅</td><td>28駅</td><td>4駅</td></tr>
+<tr class="childcare"><th scope="row">保育施設等</th><td>0.027</td><td>0.013</td><td>49駅</td><td>52駅</td><td>19駅</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">「同方向」は、指標を替えても広告が上位・住民評価が下位のままの駅と、その逆の駅の合計。</p>
+<p>公園・緑地の順位相関は、NPMIで0.332、言及率で0.328。NPMIで抽出した20駅のうち、言及率でも同方向の候補駅は<strong>4駅</strong>。</p>
+</section>
+<section>
+<h2 class="area">図2　項目別の候補駅の内訳・地図・散布図</h2>
+<div class="choices" role="group" aria-label="表示する住民評価の項目">
+<input id="pick-quiet" name="field" type="radio"><label for="pick-quiet">閑静さ</label>
+<input id="pick-shopping" name="field" type="radio"><label for="pick-shopping">スーパー・量販店等</label>
+<input id="pick-parks" name="field" type="radio" checked><label for="pick-parks">公園・緑地等</label>
+<input id="pick-childcare" name="field" type="radio"><label for="pick-childcare">保育施設等</label>
+
+<div class="view">
+<div class="byfield quiet"><strong>閑静さ　<span class="note">Topic 3　閑静な住宅街</span></strong><div class="overlap"><div class="key"><span><i class="square" style="background:#305a83"></i>NPMIのみ　15駅</span><span><i class="square" style="background:#65736b"></i>両方で同方向　14駅</span><span><i class="square" style="background:#b26021"></i>言及率のみ　10駅</span></div><div class="segments" aria-hidden="true"><span style="width:38.4615385%"></span><span style="width:35.8974359%"></span><span style="width:25.6410256%"></span></div></div><p class="maptxt">NPMIによる候補29駅の内訳　広告下位・住民評価上位 14駅、広告上位・住民評価下位 15駅</p></div>
+<div class="byfield shopping"><strong>スーパー・量販店等　<span class="note">Topic 9　日常生活施設</span></strong><div class="overlap"><div class="key"><span><i class="square" style="background:#305a83"></i>NPMIのみ　22駅</span><span><i class="square" style="background:#65736b"></i>両方で同方向　21駅</span><span><i class="square" style="background:#b26021"></i>言及率のみ　25駅</span></div><div class="segments" aria-hidden="true"><span style="width:32.3529412%"></span><span style="width:30.8823529%"></span><span style="width:36.7647059%"></span></div></div><p class="maptxt">NPMIによる候補43駅の内訳　広告下位・住民評価上位 23駅、広告上位・住民評価下位 20駅</p></div>
+<div class="byfield parks"><strong>公園・緑地等　<span class="note">Topic 6　散歩・運動</span></strong><div class="overlap"><div class="key"><span><i class="square" style="background:#305a83"></i>NPMIのみ　16駅</span><span><i class="square" style="background:#65736b"></i>両方で同方向　4駅</span><span><i class="square" style="background:#b26021"></i>言及率のみ　24駅</span></div><div class="segments" aria-hidden="true"><span style="width:36.3636364%"></span><span style="width:9.0909091%"></span><span style="width:54.5454545%"></span></div></div><p class="maptxt">NPMIによる候補20駅の内訳　広告下位・住民評価上位 11駅、広告上位・住民評価下位 9駅</p></div>
+<div class="byfield childcare"><strong>保育施設等　<span class="note">Topic 13　学校・学区と子育て</span></strong><div class="overlap"><div class="key"><span><i class="square" style="background:#305a83"></i>NPMIのみ　30駅</span><span><i class="square" style="background:#65736b"></i>両方で同方向　19駅</span><span><i class="square" style="background:#b26021"></i>言及率のみ　33駅</span></div><div class="segments" aria-hidden="true"><span style="width:36.5853659%"></span><span style="width:23.1707317%"></span><span style="width:40.2439024%"></span></div></div><p class="maptxt">NPMIによる候補49駅の内訳　広告下位・住民評価上位 22駅、広告上位・住民評価下位 27駅</p></div>
+
+<div class="key legendmap">
+<span><i class="dot" style="--c:#169b76"></i>広告が低く住民評価が高い</span>
+<span><i class="dot" style="--c:#e0660b"></i>広告が高く住民評価が低い</span>
+<span><i class="dot" style="--c:#497dad"></i>両方高い</span>
+<span><i class="dot" style="--c:#9864a5"></i>両方低い</span>
+<span><i class="dot" style="--c:#bcbcbc"></i>その他</span></div>
+<div class="pair">
+<figure><h3>駅別分布（NPMIと住民評価）</h3>
+<div class="crop m"><img alt="選択項目の駅別分布。広告と住民評価の上下四分位による色分け" src="./figures/npmi-map.png"></div></figure>
+<figure><h3>駅別順位の散布図（NPMIと住民評価）</h3>
+<div class="crop s"><img alt="選択項目の駅別順位。横軸は広告NPMI順位、縦軸は住民評価順位" src="./figures/npmi-scatter.png"></div></figure>
+</div>
+<p class="note">地図・散布図はNPMIによる分類。緑と橙が候補駅。散布図は1点につき1駅、右ほど広告NPMI、上ほど住民評価の順位が高い駅。</p>
+<figure class="byfield parks parks-comparison">
+<h3>公園・緑地等　指標別の候補駅の分布</h3>
+<img src="./figures/parks-comparison.png" alt="公園・緑地の候補駅の比較。青い三角はNPMIのみ16駅、黒縁の丸は両指標で同方向の4駅、橙の四角は言及率のみ24駅、灰色の点はその他353駅。">
+<figcaption>言及率の検索対象は説明文のみ。出典　マンション広告の説明文、大東建託「住みここち」調査（2022〜2025年）、国土数値情報（行政区域）。</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<footer>使用データ　マンション広告の説明文、大東建託「住みここち」調査（2022〜2025年）。地図・散布図は12月18日の駅別分析結果より再掲。</footer>
 </main>
 </body>
 </html>
