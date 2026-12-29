@@ -1,0 +1,51 @@
+#topics-1229{display:block;box-sizing:border-box;max-width:1010px;margin:0 auto;color:#202c36;background:white;font:16px/1.72 system-ui,"Yu Gothic","Hiragino Sans",sans-serif;line-break:strict;text-align:left;scroll-margin-top:1rem}
+#topics-1229 *{box-sizing:border-box}
+#topics-1229 h1{font-size:1.48em;line-height:1.55;margin:0 0 .7em;padding-bottom:.4em;color:#1d303e;border-bottom:2px solid #304d63}
+#topics-1229 h2{font-size:1.1em;margin:1.2em 0 .45em;line-height:1.55}
+#topics-1229 p{margin:.42em 0}
+#topics-1229 .r29finding{margin:1em 0}
+#topics-1229 figure{display:block;margin:0}
+#topics-1229 figcaption,#topics-1229 .rmethod{font-size:.86em;color:#455764;margin:.68em 0;line-height:1.7}
+#topics-1229 .rrscroll{display:block;max-width:100%;overflow-x:auto}
+#topics-1229 table{border-collapse:collapse;width:100%;font-size:.92em;line-height:1.55;font-variant-numeric:tabular-nums;table-layout:auto}
+#topics-1229 th,#topics-1229 td{border:0;border-bottom:1px solid #d4dfe5;padding:.61em .72em;vertical-align:middle;text-align:right}
+#topics-1229 th:first-child{text-align:left}
+#topics-1229 td,#topics-1229 thead th{white-space:nowrap}
+#topics-1229 thead th,#topics-1229 th.rrnote{background:#eff3f6;font-size:.93em;font-weight:600;text-align:right}
+#topics-1229 thead th:first-child,#topics-1229 th.rrnote{text-align:left}
+#topics-1229 tbody th{font-weight:500;min-width:13em}
+#topics-1229 #r29-five th:first-child{min-width:15.9em}
+#topics-1229 small{display:block;color:#475b69;font-size:.9em;font-weight:400;margin-top:.12em}
+#topics-1229 .rbeta,#topics-1229 .beta{color:#174f79;font-weight:650}
+#topics-1229 .rplot{width:28%;min-width:202px;padding:.32em .12em}
+#topics-1229 .rplot img{display:block;width:100%;min-width:194px;height:auto}
+#topics-1229 details{margin:1em 0}
+#topics-1229 summary{cursor:pointer;text-decoration:underline;text-underline-offset:.23em;font-weight:500;color:#174f79}
+#topics-1229 .controls{display:grid;grid-template-columns:1.3fr 1fr;gap:.6em 1.4em;margin:.7em 0}
+#topics-1229 label{display:block;font-size:.87em;min-width:0}
+#topics-1229 button,#topics-1229 select{background:white;color:#193f5b;border:1px solid #8ba0af;font:inherit;cursor:pointer;border-radius:3px;padding:.55em .65em}
+#topics-1229 select{display:block;width:100%;margin-top:.25em;font-size:.98rem;text-overflow:ellipsis}
+#topics-1229 button{font-size:.86em;padding:.4em .85em}
+#topics-1229 button:disabled{cursor:default;color:#657884;border-color:#bfcbd2}
+#topics-1229 button:hover,#topics-1229 tbody tr:hover{background:#f3f7fa}
+#topics-1229 .page{display:flex;gap:.7em;align-items:center;margin:.8em 0;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+#topics-1229 #r29-chosen{font-weight:600;color:#20455f}
+#topics-1229 #r29-count{font-size:.9em;color:#435869}
+#topics-1229 [hidden]{display:none!important}
+#topics-1229 :focus-visible{outline:2px solid #145f87;outline-offset:2px}
+@media(max-width:920px){#topics-1229 th,#topics-1229 td{padding:.55em .4em}}
+@media(max-width:740px){
+#topics-1229{font-size:15px}
+#topics-1229 h1{font-size:1.25em}
+#topics-1229 .controls{grid-template-columns:1fr}
+#topics-1229 table{font-size:.94em}
+#topics-1229 .rrscroll{padding-bottom:.3em}
+#topics-1229 th.rrnote{white-space:normal}
+#topics-1229 #r29-five th:first-child{min-width:14em}
+#topics-1229 .rplot{min-width:210px}
+#topics-1229 #r29-five tr>th:first-child:not(.rrnote){position:sticky;left:0;background:white;border-right:1px solid #d5dfe5;min-width:10.8em;max-width:10.8em;white-space:normal}
+#topics-1229 #r29-five thead tr>th:first-child{background:#eff3f6}
+#topics-1229 .rrscroll::after{display:block;content:'表の続きは横スクロールで表示。';font-size:.83em;color:#4d626e;position:sticky;left:0;margin-top:.25em}
+}
+#topics-1229 th.rlabel{width:26%;text-align:left}
+#topics-1229 tbody.radd th,#topics-1229 tbody.radd td{border-top:2px solid #91a5b3;background:#f5f8fa}
